@@ -1,2 +1,0 @@
-![](https://github.com/cspence001/mapdata-wiki/blob/c2894521a963287a03340d8956b4285458d6214f/image-removebg-preview.png)
-![](https://github.com/cspence001/mapdata-wiki/blob/c2894521a963287a03340d8956b4285458d6214f/image-removebg-preview.png)
