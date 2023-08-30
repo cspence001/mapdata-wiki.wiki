@@ -22,10 +22,10 @@ Our primary goal with this pipeline is to process the PPP loan data, which inclu
    Data quality is essential for meaningful analysis. We perform data cleaning and transformation steps, handling missing or erroneous data to ensure accurate results.
 
 4. **Geospatial Analysis:**
-   Leveraging libraries like GeoPandas and PostGIS, we conduct powerful geospatial operations such as spatial joins, buffering, and clustering. These techniques help us unveil geographical trends and relationships within the data.
+   Leveraging libraries like GeoPandas and Leaflet, we conduct powerful geospatial operations such as spatial joins, buffering, and clustering. These techniques help us unveil geographical trends and relationships within the data.
 
 5. **Database Creation and Management:**
-   We create a geospatially enabled database using a robust database management system, such as PostgreSQL with PostGIS extension. This structure optimizes storage and retrieval of geospatial data.
+   We create a geospatially enabled database using a robust database management system, such as AWS S3 storage with CloudFront distribution. This structure optimizes storage and retrieval of geospatial data.
 
 6. **Map-Style Analysis Application:**
    Our pipeline integrates with a map-style analysis application, allowing users to interactively explore and visualize PPP loan data on a map. Users can filter, query, and generate insights tailored to their specific needs.
