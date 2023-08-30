@@ -13,5 +13,5 @@
 <p>The pipeline incorporates geocoding techniques to convert business addresses from the PPP Loan data into geographic coordinates (latitude and longitude). This enrichment allows businesses to be accurately positioned on a map for geospatial analysis.</p>
 <b>Geospatial Processing</b>
 <p>Geospatial processing is a critical component where enriched data is analyzed spatially. Techniques such as spatial joins, buffering, and clustering are applied using Shapefiles and GeoPandas library. This step unveils geographical patterns, relationships, and trends within the data.</p>
-<b<Database Creation
-<p>A geospatially enabled database is created using a database management system like PostgreSQL with the PostGIS extension. This database structure optimizes storage and retrieval of geospatial data. The cleaned and enriched data is stored here for efficient querying and analysis.</p>
+<b<Database Creation</b>
+<p>A geospatially enabled database is created using a database management systems AWS S3 and CloudFront CDN. This database structure optimizes storage and retrieval of geospatial data. The cleaned and enriched data is stored here for efficient querying and analysis.</p>
