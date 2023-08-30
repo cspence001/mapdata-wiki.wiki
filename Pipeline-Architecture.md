@@ -1,1 +1,0 @@
-![](https://github.com/cspence001/mapdata-wiki/blob/b72a5cba7d5046d0c2f3ffd81fb1dde53663ed0e/image.png)
