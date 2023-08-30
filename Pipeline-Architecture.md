@@ -5,6 +5,7 @@
 ![](https://github.com/cspence001/mapdata-wiki/blob/2feb3dd3d0f624f35f3688edb9eb09f3704163cf/image5.png)
 
 ***
+
 <b>Data Ingestion</b>
 <p>The pipeline begins with data ingestion, where raw PPP Loan Program data is collected from official sources or relevant datasets. This data is typically provided in various formats such as CSV, Excel, or JSON. An ingestion component retrieves the data and prepares it for further processing.</p>
 <b>Transformation</b>
