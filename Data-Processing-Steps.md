@@ -14,6 +14,8 @@
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
 [[db link/img]]
 
+[[associated repo/notebook]]
+
 ## Processing Step: Geospatial FIPS Processing 
 
 **Purpose:** The purpose of this step is to obtain FIPS Codes using geographic coordinates (latitude and longitude) in order to link data within geographic boundaries (e.g. states, counties, block group, blocks). Association of data with FIPS codes enables generation of choropleth map aggregations for display of data variations across regions.
