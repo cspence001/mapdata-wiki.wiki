@@ -6,10 +6,12 @@
 1. **Data Collection:** Retrieve the PPP Loan data containing business addresses.
 
 2. **Geocoding:** Utilize a geocoding service (e.g., Google Maps API, Census Geocoder) to convert addresses into latitude and longitude coordinates.
+   * Script Process using Google Geocode API
 
 3. **Data Enrichment:** Create new columns in the dataset to store the geospatial coordinates (latitude and longitude) for each business.
 
 4. **Quality Check:** Handle cases where geocoding may fail due to incomplete or ambiguous addresses. Implement fallback strategies to ensure accurate coordinates.
+   * Script Process integrates if/else scheme for Not Found.
 
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
 [[db link/img]]
@@ -25,10 +27,13 @@
 1. **Data Collection:** Retrieve the enriched PPP Loan data containing geographic coordinates (latitude and longitude).
 
 2. **FIPS Codes:** Utilize U.S. Census Geocoder to obtain full 15-digit FIPS Code for each business location.
+   * Script Process using Selenium Chrome Webdriver, Splinter Browser Parsing, Beautiful Soup 4 to input query parameters (coordinates) and scrape FIPS Codes from U.S. Census Geocoder.
 
 3. **Data Enrichment:** Create new column in the dataset to store the FIPS (FIPScode) for each business.
 
 4. **Quality Check:** Handle cases where FIPS coding may fail due to incomplete or ambiguous addresses. Implement fallback strategies to ensure accurate coordinates.
+   * Check to ensure State Field matches State FIPS code (2-digit)
+   * Check to ensure FIPS Codes are 15 digits in string (type) length.
 
 5. **Error Handling:** Identify and log any FIPS coding errors for further investigation or manual correction.<br>
 [[db link/img]]
