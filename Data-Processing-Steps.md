@@ -33,6 +33,8 @@
 5. **Error Handling:** Identify and log any FIPS coding errors for further investigation or manual correction.<br>
 [[db link/img]]
 
+[[associated repo/notebook]]
+
 ## Processing Step: Geospatial Analysis
 
 **Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
@@ -52,7 +54,5 @@
 
 5. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
-
-
-
+[[associated repo/notebook]]
 
