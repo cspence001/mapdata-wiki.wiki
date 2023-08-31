@@ -12,9 +12,9 @@
 4. **Quality Check:** Handle cases where geocoding may fail due to incomplete or ambiguous addresses. Implement fallback strategies to ensure accurate coordinates.
 
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
-[[addresses updated db link/img]]
+[[db link/img]]
 
-<br><br>
+<br>
 ## Processing Step: Geospatial Analysis
 
 **Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
