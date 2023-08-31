@@ -9,6 +9,9 @@
 > [[SBA Office Labels|https://caweb.sba.gov/cls/cfincludes/dsp_lookup_ofccd.cfm?ffield=AssignedOfficeCode]]
 > > <p>The pipeline uses the portal to obtain SBA District Office Names to create Label references for the provided SBA Office Codes contained within the raw data source. </p>
 
+## Data Resources <br>
+> [U.S. BUREAU OF LABOR STATISTICS](https://www.bls.gov/) 
+> > <p> Used to reference standard ranges of company size (number of employees).
 
 ## Geospatial Data Sources <br>
 > [[Google Maps Geocoder|https://developers.google.com/maps/documentation/javascript/reference/geocoder]] <br>
