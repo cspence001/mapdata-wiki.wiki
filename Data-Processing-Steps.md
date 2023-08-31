@@ -36,8 +36,9 @@
 **Transformations:**
 
 1. **Spatial Joins:** Combine the enriched PPP Loan data with other geospatial datasets (e.g., geographic boundaries) to assign additional attributes to each business location.
+   * TIGERLine ShapeFiles, turf.js (points in polygon)
 
-2. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances.
+2. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
 
 3. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
 
