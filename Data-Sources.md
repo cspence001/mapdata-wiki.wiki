@@ -1,5 +1,4 @@
 ## Raw Data Sources<br>
-Used in Initial Pipeline Process<br>
 
 > [[U.S. PPP Loan Data|https://data.sba.gov/dataset/ppp-foia]]
 > > <p>The pipeline uses the latest dataset as provided by the SBA as of June 30, 2023 for all loans >150K. The original pipeline process uses the dataset as provided by the SBA on June 21, 2021. Both datasets are processed within the data repositories and are referenced with associated labels in the notebook script nomenclature. As updated datasets became available, comparative analysis between the versions was performed.</p>
