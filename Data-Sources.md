@@ -9,7 +9,7 @@ Used in Initial Pipeline Process<br>
 > > [[insert 2 DataFrames]]
 > [[SBA Office Labels|https://caweb.sba.gov/cls/cfincludes/dsp_lookup_ofccd.cfm?ffield=AssignedOfficeCode]]
 > > <p>The pipeline uses the portal to obtain SBA District Office Names to create Label references for the provided SBA Office Codes contained within the raw data source. </p>
-<br>
+
 
 ## Geospatial Data Sources <br>
 > [[Google Maps Geocoder|https://developers.google.com/maps/documentation/javascript/reference/geocoder]] <br>
