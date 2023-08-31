@@ -14,6 +14,20 @@
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
 [[db link/img]]
 
+## Processing Step: Geospatial FIPS Processing 
+
+**Purpose:** The purpose of this step is to obtain FIPS Codes using geographic coordinates (latitude and longitude) in order aggregate geographic boundaries (e.g. states, counties, block group, blocks). Geospatial FIPS processing enables visualization of choropleth map aggregations and facilitates subsequent geospatial analysis.
+
+1. **Data Collection:** Retrieve the enriched PPP Loan data containing geographic coordinates (latitude and longitude).
+
+2. **FIPS Codes:** Utilize U.S. Census Geocoder to obtain full 15-digit FIPS Code for each business location.
+
+3. **Data Enrichment:** Create new column in the dataset to store the FIPS (FIPScode) for each business.
+
+4. **Quality Check:** Handle cases where FIPS coding may fail due to incomplete or ambiguous addresses. Implement fallback strategies to ensure accurate coordinates.
+
+5. **Error Handling:** Identify and log any FIPS coding errors for further investigation or manual correction.<br>
+[[db link/img]]
 
 ## Processing Step: Geospatial Analysis
 
