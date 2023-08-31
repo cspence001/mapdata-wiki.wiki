@@ -1,0 +1,38 @@
+**Processing Step: Geospatial Data Enrichment**
+
+**Purpose:** The purpose of this step is to convert business addresses from the PPP Loan data into precise geographic coordinates (latitude and longitude). Geospatial enrichment enables accurate visualization of businesses on a map and facilitates subsequent geospatial analysis.
+
+**Transformations:**
+1. **Data Collection:** Retrieve the PPP Loan data containing business addresses.
+
+2. **Geocoding:** Utilize a geocoding service (e.g., Google Maps API, Census Geocoder) to convert addresses into latitude and longitude coordinates.
+
+3. **Data Enrichment:** Create new columns in the dataset to store the geospatial coordinates (latitude and longitude) for each business.
+
+4. **Quality Check:** Handle cases where geocoding may fail due to incomplete or ambiguous addresses. Implement fallback strategies to ensure accurate coordinates.
+
+5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
+[[addresses updated db link/img]]<br>
+
+
+**Processing Step: Geospatial Analysis**
+
+**Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
+
+**Transformations:**
+
+1. **Spatial Joins:** Combine the enriched PPP Loan data with other geospatial datasets (e.g., geographic boundaries) to assign additional attributes to each business location.
+
+2. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances.
+
+3. **Clustering:** [[not integrated]] Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration.
+
+4. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.<br>
+> <p>Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) </p>>
+
+5. **Distance Calculations:** [[not integrated]] Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics.
+
+
+
+
+
