@@ -14,7 +14,7 @@
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
 [[db link/img]]
 
-<br>
+
 ## Processing Step: Geospatial Analysis
 
 **Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
