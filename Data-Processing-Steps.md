@@ -16,7 +16,7 @@
 
 ## Processing Step: Geospatial FIPS Processing 
 
-**Purpose:** The purpose of this step is to obtain FIPS Codes using geographic coordinates (latitude and longitude) in order aggregate geographic boundaries (e.g. states, counties, block group, blocks). Geospatial FIPS processing enables visualization of choropleth map aggregations and facilitates subsequent geospatial analysis.
+**Purpose:** The purpose of this step is to obtain FIPS Codes using geographic coordinates (latitude and longitude) in order to link data within geographic boundaries (e.g. states, counties, block group, blocks). Association of data with FIPS codes enables generation of choropleth map aggregations for display of data variations across regions.
 
 1. **Data Collection:** Retrieve the enriched PPP Loan data containing geographic coordinates (latitude and longitude).
 
@@ -42,7 +42,7 @@
 3. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
 
 4. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
-<p> Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) </p>
+   * <p> Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) </p>
 
 5. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
