@@ -40,24 +40,29 @@
 
 [[associated repo/notebook]]
 
-## Processing Step: Geospatial Analysis
+## Processing Step: Geospatial Aggregation
 
-**Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
+**Purpose:** This step focuses on preparing enriched PPP Loan data for spatial analysis. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
 
 **Transformations:**
 
-1. **Spatial Joins:** Combine the enriched PPP Loan data with other geospatial datasets (e.g., geographic boundaries) to assign additional attributes to each business location.
+
+1. **Coordinate Transformations:** Convert data to GeoDataFrame and transform geographic coordinates (latitude and longitude) into POINT geometry coordinates.
+   * geopandas to covert to GeoDataFrame
+   * shapely.geometry to create POINT geometry for each coordinate pair 
+
+2. **Spatial Joins:** Combine the enriched PPP Loan data with other geospatial datasets (e.g., geographic boundaries) to assign additional attributes to each business location.
    * TIGERLine ShapeFiles (polygon geometry) 
    * turf.js (points in polygon)
 
-2. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
+3. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
 
-3. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
+4. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
 
-4. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
+5. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
    * Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) 
 
-5. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
+6. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
 [[associated repo/notebook]]
 
