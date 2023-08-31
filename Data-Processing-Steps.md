@@ -1,4 +1,4 @@
-**Processing Step: Geospatial Data Enrichment**
+## Processing Step: Geospatial Data Enrichment
 
 **Purpose:** The purpose of this step is to convert business addresses from the PPP Loan data into precise geographic coordinates (latitude and longitude). Geospatial enrichment enables accurate visualization of businesses on a map and facilitates subsequent geospatial analysis.
 
@@ -15,7 +15,7 @@
 [[addresses updated db link/img]]
 
 <br><br>
-**Processing Step: Geospatial Analysis**
+## Processing Step: Geospatial Analysis
 
 **Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
 
