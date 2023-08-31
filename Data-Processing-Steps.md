@@ -18,6 +18,8 @@
 
 **Purpose:** The purpose of this step is to obtain FIPS Codes using geographic coordinates (latitude and longitude) in order to link data within geographic boundaries (e.g. states, counties, block group, blocks). Association of data with FIPS codes enables generation of choropleth map aggregations for display of data variations across regions.
 
+**Transformations:**
+
 1. **Data Collection:** Retrieve the enriched PPP Loan data containing geographic coordinates (latitude and longitude).
 
 2. **FIPS Codes:** Utilize U.S. Census Geocoder to obtain full 15-digit FIPS Code for each business location.
