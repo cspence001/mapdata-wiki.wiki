@@ -12,9 +12,9 @@
 4. **Quality Check:** Handle cases where geocoding may fail due to incomplete or ambiguous addresses. Implement fallback strategies to ensure accurate coordinates.
 
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
-[[addresses updated db link/img]]<br>
+[[addresses updated db link/img]]
 
-
+<br><br>
 **Processing Step: Geospatial Analysis**
 
 **Purpose:** This step focuses on conducting spatial analysis on the enriched PPP Loan data. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
@@ -28,7 +28,7 @@
 3. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
 
 4. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
-<h6>* Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) </h6>
+<h6> Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) </h6>
 
 5. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
