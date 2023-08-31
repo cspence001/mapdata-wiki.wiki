@@ -5,4 +5,4 @@
 > [[NAICS Files|https://www.census.gov/naics/?48967]]
 > > <p> The pipeline integrates the latest publicly available datasets for NAICS Codes as of 2022 for component pairing Industry, Industry Sub-sector, and Long Name for each Loan.</p>
 > [[SBA Office Labels|https://caweb.sba.gov/cls/cfincludes/dsp_lookup_ofccd.cfm?ffield=AssignedOfficeCode]]
-> > <p>The pipeline uses the provided SBA Office Codes contained within the raw data source and a script process is used to create label references for the associated District Office Name from the portal to be paired with each Loan. </p>
+> > <p>The pipeline uses the portal to obtain SBA District Office Names to create Label references for the provided SBA Office Codes contained within the raw data source. </p>
