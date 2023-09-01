@@ -18,7 +18,7 @@
 4. **Column Additions**: Create new columns to provide deeper insight and contribute to meaningful analysis based on information contained in the raw dataset.
    * Address Concatenation: (Borrower, Servicing Lender) Full Address = Address + City + State
    * Loan Calculations: 
-> > Estimated Lender Percent column values (.01, .03, .05) based on 3 ranges of Current Approval Amount. 
+> > Estimated Lender Percent column values (.01, .03, .05) based on 3 ranges of Current Approval Amount. <br>
 > > Estimated Lender Profit = Current Approval *  Lender Percent
    * SBA Labeling: Labeling of SBA Office Codes with associated District Office Name.
 
