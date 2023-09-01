@@ -13,7 +13,7 @@
 
 3. **Value Range Labeling:** Identify Columns with classifiable value ranges to create columns with associated values for incremental query filtering.
    * Loan Ranges: column based on 5 ranges of Current Approval Amount.
-   * Job Ranges: column based on 8 Ranges of Job Reported. Ranges determined by [U.S. Bureau of Labor Statistics](https://www.bls.gov/) standardization maxed at 500 (max limit of company size to qualify). 
+   * Job Ranges: column based on 8 Ranges of Jobs Reported. Ranges determined by [U.S. Bureau of Labor Statistics](https://www.bls.gov/) standardization maxed at 500 (max limit of company size to qualify). 
 
 4. **Column Additions**: Create new columns to provide deeper insight and contribute to meaningful analysis based on information contained in the raw dataset.
    * Address Concatenation: (Borrower, Servicing Lender) Full Address = Address + City + State
