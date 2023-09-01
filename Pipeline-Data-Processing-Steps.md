@@ -16,10 +16,11 @@
    * Job Ranges: column based on 8 Ranges of Job Reported. Ranges determined by [U.S. Bureau of Labor Statistics](https://www.bls.gov/) standardization maxed at 500 (max limit of company size to qualify). 
 
 4. **Column Additions**: Create new columns to provide deeper insight and contribute to meaningful analysis based on information contained in the raw dataset.
-   * Address Concatenation: (Borrower, Servicing Lender) Full Address = Address + City + State (string)
-   * Loan Calculations: Estimated Lender Percent column values (.01, .03, .05) based on 3 ranges of Current Approval Amount. 
-                        Estimated Lender Profit = Current Approval *  Lender Percent
-   * Other Labels:
+   * Address Concatenation: (Borrower, Servicing Lender) Full Address = Address + City + State
+   * Loan Calculations: 
+> > Estimated Lender Percent column values (.01, .03, .05) based on 3 ranges of Current Approval Amount. 
+> > Estimated Lender Profit = Current Approval *  Lender Percent
+   * SBA Labeling: Labeling of SBA Office Codes with associated District Office Name.
 
 
 ## NAICS Code Merging
