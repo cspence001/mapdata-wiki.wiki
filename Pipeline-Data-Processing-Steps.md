@@ -33,3 +33,13 @@
 
 
 ## Hashing Conditions
+**Purpose:** The purpose of this step is to create a code reference that is representative of multiple attributes associated with each business loan. Simplification of these parameters reduces storage size and enables quick feature filtering in application.
+
+**Transformations:**
+1. **Groupby Evaluation:** Through process of aggregate group structures and evaluation of unique values, determine attributes and structure of Hash parameter.
+2. **NAICS Formatting:** Format missing NAICSCode values to be represented with 000000 field attributes for Industry and Industry Subsector.
+3. **Condition Range Encoding:**  Use conditional range encoding to represent unique values of each qualified attribute.
+    * e.g. Job Ranges - labeled in previous pipeline process as "Fewer than 5", "5 to 9", "10 to 19", etc. become JR1, JR2, JR3 respectively.
+4. **Hashing:** create a single parameter representative of multiple attribute ranges for each business. This serves as a single field query for parsing loan attributes in the application. 
+    * Determine and relevant pair structures based on most dominant attributes. Industry > Subsector IND00SS00
+    * Sort by feature values in ascending order.
