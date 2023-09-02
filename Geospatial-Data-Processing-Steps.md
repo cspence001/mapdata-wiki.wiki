@@ -6,7 +6,7 @@
 1. **Data Collection:** Retrieve the PPP Loan data containing business addresses.
 
 2. **Geocoding:** Utilize a geocoding service (e.g., Google Maps API, Census Geocoder) to convert addresses into latitude and longitude coordinates.
-   * Python script Process using Google Geocode API
+   * Python script process using Google Geocode API
 
 3. **Data Enrichment:** Create new columns in the dataset to store the geospatial coordinates (latitude and longitude) for each business.
 
