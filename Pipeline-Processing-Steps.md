@@ -43,3 +43,4 @@
 4. **Hashing:** create a single parameter representative of multiple attribute ranges for each business. This serves as a single field query for parsing loan attributes in the application. 
     * Determine and relevant pair structures based on most dominant attributes. Industry > Subsector IND00SS00
     * Sort by feature values in ascending order.
+    * Pipe results to Main DataFrame and drop columns of covered values.
