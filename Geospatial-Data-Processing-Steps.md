@@ -27,7 +27,7 @@
 1. **Data Collection:** Retrieve the enriched PPP Loan data containing geographic coordinates (latitude and longitude).
 
 2. **FIPS Codes:** Utilize U.S. Census Geocoder to obtain full 15-digit FIPS Code for each business location.
-   * Python script process using Selenium Chrome Webdriver, Splinter Browser Parsing, Beautiful Soup 4 to input query parameters (coordinates) and scrape FIPS Codes from U.S. Census Geocoder.
+   * Python script process 
 
 3. **Data Enrichment:** Create new column in the dataset to store the FIPS (FIPScode) for each business.
 
