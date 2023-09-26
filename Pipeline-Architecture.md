@@ -18,3 +18,9 @@
 <p>Geospatial aggregation is a critical component of the end-stage pipeline that prepares enriched data to be analyzed spatially. Techniques such as coordinate transformations, spatial joins, and spatial aggregations are applied using Shapefiles and GeoPandas library. This step creates relationships to identify geographical patterns and trends within the data.</p>
 <b>Database Creation</b>
 <p>A geospatially enabled database is created using a database management systems AWS S3 and CloudFront CDN. This database structure optimizes storage and retrieval of geospatial data. The cleaned and enriched data is stored here for efficient querying and analysis.</p>
+
+
+
+## Notebook Process
+
+***
