@@ -24,5 +24,3 @@
 ## Notebook Process
 
 ***
-
-![](https://github.com/cspence001/mapdata-wiki/blob/422917a2bbba3cd426c087de4f39eb30c5937649/img/Pipeline_full.png)
