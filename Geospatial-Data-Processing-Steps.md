@@ -52,7 +52,8 @@
    * shapely.geometry to create POINT geometry for each coordinate pair 
 
 2. **Spatial Joins:** Combine the enriched PPP Loan data with other geospatial datasets (e.g., geographic boundaries) to assign additional attributes to each business location.
-   * TIGERLine ShapeFiles (polygon geometry) 
+   * TIGERLine ShapeFiles (polygon geometry)
+   * simplify geometry of features using Mapshaper
 
 3. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
 
