@@ -55,14 +55,16 @@
    * TIGERLine ShapeFiles (polygon geometry)
    * simplify geometry of features using Mapshaper
 
-3. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
+3. **Spatial Relations:** Establish spatial relationships between the nested geographical polygons (e.g., counties contain block groups, block groups contain blocks).
 
-4. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
+4. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
 
-5. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
+5. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
+
+6. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
    * Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) 
 
-6. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
+7. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
 [[associated repo/notebook]]
 
