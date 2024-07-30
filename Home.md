@@ -31,7 +31,7 @@ Our primary goal with this pipeline is to process the PPP loan data, which inclu
    Our pipeline integrates with a map-style analysis application, allowing users to interactively explore and visualize enriched geospatial PPP loan data from our stored database using libraries such as MapBox, Leaflet, turf.js, and ESRI. Users can filter, query, and generate insights tailored to their specific needs.
 
 7. **Performance Optimization:**
-   To ensure efficient processing, we implement performance optimization techniques, especially crucial for large-scale geospatial data. The processing pipeline is designed for the fast retrieval of external resources through available APIs and public databases. Structural modifications ensure that the resultant database improves performance in the client GUI.
+   To ensure efficient processing, we implement performance optimization techniques, especially crucial for large-scale geospatial data. The processing pipeline is designed for the fast retrieval of external resources through available APIs and public databases. Structural choices ensure that the resultant database enhances performance in the client GUI.
 
 8. **Scalability and Future Expansion:**
    Our pipeline is designed with scalability in mind. As more PPP loan data becomes available or new geospatial analysis requirements emerge, the pipeline can be extended and adapted accordingly.
