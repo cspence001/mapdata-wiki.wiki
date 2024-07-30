@@ -22,7 +22,7 @@ Our primary goal with this pipeline is to process the PPP loan data, which inclu
    Data quality is essential for meaningful analysis. We perform data cleaning and transformation steps, handling missing or erroneous data to ensure accurate results.
 
 4. **Geospatial Analysis:**
-   Leveraging libraries like GeoPandas with TIGERLine ShapeFiles, we conduct powerful geospatial operations such as spatial joins, aggregations, and clustering. These techniques will help us unveil geographical trends and relationships within the data on the map.
+   Leveraging libraries like GeoPandas with TIGERLine ShapeFiles, we conduct powerful geospatial operations such as spatial joins, aggregations, and clustering. These techniques will help us unveil geographical trends and relationships within the data.
 
 5. **Database Creation and Management:**
    We create a geospatially enabled database using a robust database management system, AWS S3 with CloudFront distribution. This advanced storage and authorization-based retrieval method enhances processing of geospatial data in production from any remote client.
