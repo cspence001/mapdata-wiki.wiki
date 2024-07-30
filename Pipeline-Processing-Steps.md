@@ -25,6 +25,7 @@
 
 ## NAICS Code Merging
 **Purpose:** This step in the data process pipeline uses NAICS codes provided in the raw PPP Loan Dataset and to label associated industry values for each business.
+
 **Use Case:** Enables user-friendly selection by label for filtering by Industry and sub-sector in GUI. 
 
 **Transformations:**
@@ -35,6 +36,7 @@
 
 ## Hashing Conditions
 **Purpose:** The purpose of this step is to create a code reference that is representative of multiple categorical attributes associated with each business loan. 
+
 **Use Case:** Simplification of these parameters reduces storage size and enables quick feature filtering in application.
 
 **Transformations:**
