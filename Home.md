@@ -22,16 +22,16 @@ Our primary goal with this pipeline is to process the PPP loan data, which inclu
    Data quality is essential for meaningful analysis. We perform data cleaning and transformation steps, handling missing or erroneous data to ensure accurate results.
 
 4. **Geospatial Analysis:**
-   Leveraging libraries like GeoPandas and Leaflet, we conduct powerful geospatial operations such as spatial joins, aggregations, and clustering. These techniques help us unveil geographical trends and relationships within the data.
+   Leveraging libraries like GeoPandas, we conduct powerful geospatial operations such as spatial joins, aggregations, and clustering. These techniques help us unveil geographical trends and relationships within the data.
 
 5. **Database Creation and Management:**
-   We create a geospatially enabled database using a robust database management system, such as AWS S3 storage with CloudFront distribution. This structure optimizes storage and retrieval of geospatial data.
+   We create a geospatially enabled database using a robust database management system, AWS S3 with CloudFront distribution. This advanced storage and authorization-based retrieval method enhances processing of geospatial data in production from any remote client.
 
 6. **Map-Style Analysis Application:**
-   Our pipeline integrates with a map-style analysis application, allowing users to interactively explore and visualize PPP loan data on a map. Users can filter, query, and generate insights tailored to their specific needs.
+   Our pipeline integrates with a map-style analysis application, allowing users to interactively explore and visualize enriched geospatial PPP loan data using libraries such as MapBox, Leaflet, turf.js, and ESRI. Users can filter, query, and generate insights tailored to their specific needs.
 
 7. **Performance Optimization:**
-   To ensure efficient processing, we implement performance optimization techniques, especially crucial for large-scale geospatial data.
+   To ensure efficient processing, we implement performance optimization techniques, especially crucial for large-scale geospatial data. The processing pipeline is designed for the fast retrieval of external resources through available APIs and public databases. Structural modifications ensure that the resultant database improves performance in the client GUI.
 
 8. **Scalability and Future Expansion:**
    Our pipeline is designed with scalability in mind. As more PPP loan data becomes available or new geospatial analysis requirements emerge, the pipeline can be extended and adapted accordingly.
