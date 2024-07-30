@@ -20,7 +20,9 @@
 
 ## Processing Step: Geospatial FIPS Processing 
 
-**Purpose:** The purpose of this step is to obtain FIPS Codes using geographic coordinates (latitude and longitude) in order to link data within geographic boundaries (e.g. states, counties, block group, blocks). Association of data with FIPS codes enables generation of choropleth map aggregations for display of data variations across regions.
+**Purpose:** The purpose of this step is to obtain FIPS Codes for each business using their geographic point coordinates in order to identify associative geographic boundaries (e.g. states, counties, block group, blocks). 
+
+**Use Case:** Association of data with FIPS codes enables generation of choropleth map aggregations for display of data variations across regions.
 
 **Transformations:**
 
@@ -42,10 +44,11 @@
 
 ## Processing Step: Geospatial Aggregation
 
-**Purpose:** This step focuses on preparing enriched PPP Loan data for spatial analysis. By applying geospatial techniques, we can uncover insights related to loan distribution, regional trends, and proximity relationships.
+**Purpose:** This step focuses on preparing enriched PPP Loan data for spatial analysis by converting our database into a GeoDataFrame to create POINT geometry for coordinate pairs and associate ShapeFiles to determine polygon geometry. 
+
+**Use Case:** In determining the following, we ensure full capability of our database for analysis using geospatial techniques to uncover insights related to loan distribution, regional trends, and proximity relationships within a GUI application.
 
 **Transformations:**
-
 
 1. **Coordinate Transformations:** Convert data to GeoDataFrame and transform geographic coordinates (latitude and longitude) into POINT geometry coordinates.
    * geopandas to covert to GeoDataFrame
@@ -61,8 +64,14 @@
 
 5. **Clustering:**  Apply clustering algorithms (e.g., K-Means, DBSCAN) to identify business clusters, revealing areas with high loan concentration. [[Not Integrated]]
 
-6. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (e.g., counties, block groups, blocks) to visualize disparities in loan distribution.
-   * Aggregation of DataFrame based on Loan Number (count), Current Approval Amount (sum), Jobs Reported (sum), Servicing Lender Location ID (nunique), Estimated Lender Profit (sum), Forgiveness Amount (sum) 
+6. **Spatial Aggregation:** Aggregate loan amounts, counts, number of jobs retained within specific geographic regions (i.e., counties, block groups, blocks) to visualize disparities in loan distribution.
+   * Aggregation of DataFrame based on:
+     * Loan Number (count) 
+     * Current Approval Amount (sum)
+     * Jobs Reported (sum)
+     * Servicing Lender Location ID (nunique)
+     * Estimated Lender Profit (sum) 
+     * Forgiveness Amount (sum) 
 
 7. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
