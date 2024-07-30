@@ -16,7 +16,7 @@ Our primary goal with this pipeline is to process the PPP loan data, which inclu
    We start by gathering PPP loan data from official sources, ensuring data integrity, and integrating additional relevant datasets if necessary. This forms the foundation of our analysis.
 
 2. **Geospatial Data Enrichment:**
-   The pipeline employs geocoding techniques to convert business addresses into precise geographic coordinates (latitude and longitude). This geospatial enrichment enables us to accurately position businesses on the map. 
+   The pipeline employs geocoding techniques to convert business addresses into precise geographic coordinates (latitude and longitude) using Google Geocoding API. This geospatial enrichment enables us to accurately position businesses on the map. 
 
 3. **Data Transformation and Cleaning:**
    Data quality is essential for meaningful analysis. We perform data cleaning and transformation steps, handling missing or erroneous data to ensure accurate results.
