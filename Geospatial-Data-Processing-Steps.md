@@ -36,7 +36,6 @@
 
 5. **Error Handling:** Identify and log any FIPS coding errors for further investigation or manual correction.
 
-![](https://github.com/cspence001/mapdata-wiki/blob/4b096ea5963a82c63578d913bc0ecdaa63d03b86/process/Screenshot%202024-07-30%20at%2023.28.46.png)
 
 ## Processing Step: Geospatial Aggregation
 
