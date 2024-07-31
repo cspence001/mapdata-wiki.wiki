@@ -27,10 +27,10 @@
 ### Pipeline Process Repositories Overview 
 ![](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/img/Pipeline_full.png)
 
-Note: Full notebook process scripts are not public. 
+> Note: Full notebook process scripts are not public. 
 ***
 ### Logging Status and Tracking Changes 
-#### The following links contain example templates used for tracking changes, updates, and other data processes within the pipeline:
+The following links contain example templates used for tracking changes, updates, and other data processes within the pipeline:
 
 > Raw Data - Columns, Descriptions, Data Type, Null Counts [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/23raw.pdf)
 
