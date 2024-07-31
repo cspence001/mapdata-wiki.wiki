@@ -14,6 +14,7 @@
    * Script Process integrates if/else scheme for Not Found.
 
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
+
 [[db link/img]]
 
 ## Processing Step: Geospatial FIPS Processing 
@@ -35,8 +36,7 @@
    * Check to ensure State Field matches State FIPS code (2-digit)
    * Check to ensure FIPS Codes are 15 digits in string (type) length.
 
-5. **Error Handling:** Identify and log any FIPS coding errors for further investigation or manual correction.<br>
-[[db link/img]]
+5. **Error Handling:** Identify and log any FIPS coding errors for further investigation or manual correction.
 
 ![](https://github.com/cspence001/mapdata-wiki/blob/4b096ea5963a82c63578d913bc0ecdaa63d03b86/process/Screenshot%202024-07-30%20at%2023.28.46.png)
 
