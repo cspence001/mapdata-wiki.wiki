@@ -58,6 +58,8 @@
    * TIGERLine ShapeFiles (polygon geometry)
    * simplify geometry of features using Mapshaper
 
+![](https://github.com/cspence001/mapdata-wiki/blob/878843706fa35798949bbac2b5af111e50a2f921/process/Screenshot%202024-07-30%20at%2022.51.48.png)
+
 3. **Spatial Relations:** Establish spatial relationships between the nested geographical polygons (e.g., counties contain block groups, block groups contain blocks).
 
 4. **Buffering:** Create buffers around specific locality types (e.g., states, counties, block groups, blocks) to analyze loan distribution within certain distances. [[Not Integrated]]
@@ -72,6 +74,8 @@
      * Servicing Lender Location ID (nunique)
      * Estimated Lender Profit (sum) 
      * Forgiveness Amount (sum) 
+
+![](https://github.com/cspence001/mapdata-wiki/blob/878843706fa35798949bbac2b5af111e50a2f921/process/Screenshot%202024-07-30%20at%2022.48.34.png)
 
 7. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
 
