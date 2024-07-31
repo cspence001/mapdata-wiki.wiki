@@ -30,3 +30,6 @@
 Note: Full notebook process scripts are not public. 
 ***
 ### Logging Status and Tracking Changes 
+
+[Raw Data - Columns, Descriptions, Data Type, Null Counts](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/23raw.pdf)
+[Transformations - Added/Removed Columns, Data Type Changes, Null Updates, Hash Field Inclusions](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/dtypenulls23.pdf
