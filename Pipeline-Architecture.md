@@ -30,11 +30,12 @@
 Note: Full notebook process scripts are not public. 
 ***
 ### Logging Status and Tracking Changes 
+#### The following links contain example templates used for tracking changes, updates, and other data processes within the pipeline:
 
-Raw Data - Columns, Descriptions, Data Type, Null Counts [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/23raw.pdf)
+> Raw Data - Columns, Descriptions, Data Type, Null Counts [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/23raw.pdf)
 
-Transformations - Added/Removed Columns, Data Type Changes, Null Updates, Hash Field Inclusions [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/dtypenulls23.pdf)
+> Transformations - Added/Removed Columns, Data Type Changes, Null Updates, Hash Field Inclusions [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/dtypenulls23.pdf)
 
-File Size Tracking by State - Shapefiles, Aggregations, Points [2021](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Shapefile_Processing_2021.pdf) [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Shapefile_Processing_2023.pdf)
+> File Size Tracking by State - Shapefiles, Aggregations, Points [2021](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Shapefile_Processing_2021.pdf) [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Shapefile_Processing_2023.pdf)
 
-Full Processing by State - Geocoordinates Null, FIPS encoded Null, Hashed, Shapefile, Aggregations, S3 Upload, Parameter Stored [2021](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Processing_Chart%202021.pdf) [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Shapefile_Processing_2023.pdf)
+> Full Processing by State - Geocoordinates Null, FIPS encoded Null, Hashed, Shapefile, Aggregations, S3 Upload, Parameter Stored [2021](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Processing_Chart%202021.pdf) [2023](https://github.com/cspence001/mapdata-wiki/blob/c0785720f64322631274014e999b6ebc5655c6b9/charts/State_Shapefile_Processing_2023.pdf)
