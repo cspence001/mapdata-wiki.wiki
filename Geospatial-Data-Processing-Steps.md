@@ -16,8 +16,6 @@
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
 [[db link/img]]
 
-[[associated repo/notebook]]
-
 ## Processing Step: Geospatial FIPS Processing 
 
 **Purpose:** The purpose of this step is to obtain FIPS Codes for each business using their geographic point coordinates in order to identify associative geographic boundaries (e.g. states, counties, block group, blocks). 
@@ -78,6 +76,4 @@
 ![](https://github.com/cspence001/mapdata-wiki/blob/878843706fa35798949bbac2b5af111e50a2f921/process/Screenshot%202024-07-30%20at%2022.48.34.png)
 
 7. **Distance Calculations:** Measure distances between businesses to understand spatial relationships and identify potential competitive dynamics. [[Not Integrated]]
-
-[[associated repo/notebook]]
 
