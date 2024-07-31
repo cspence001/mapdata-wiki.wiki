@@ -15,8 +15,6 @@
 
 5. **Error Handling:** Identify and log any geocoding errors for further investigation or manual correction.<br>
 
-[[db link/img]]
-
 ## Processing Step: Geospatial FIPS Processing 
 
 **Purpose:** The purpose of this step is to obtain FIPS Codes for each business using their geographic point coordinates in order to identify associative geographic boundaries (e.g. states, counties, block group, blocks). 
